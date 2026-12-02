@@ -142,7 +142,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ### Output
 
-![Uploading Screenshot 2026-12-02 205944.png…]()
+![Uploading Screenshot 2026-12-02 224820.png…]()
+
 
 
 
